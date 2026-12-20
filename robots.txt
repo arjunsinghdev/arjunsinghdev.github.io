@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arjunsinghdev.github.io/fledgeboard/sitemap.xml
