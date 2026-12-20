@@ -40,7 +40,7 @@
         if (!end) return;
         (function tick(now) {
           var k = Math.min(1, (now - t0) / 1200);
-          el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3)));
+          el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString("en-US");
           if (k < 1) requestAnimationFrame(tick);
         })(t0);
       });
